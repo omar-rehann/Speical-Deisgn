@@ -1,0 +1,231 @@
+  * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+  }
+  
+  body {
+      font-family: Arial, sans-serif;
+      background-color: #f3f4f6;
+  }
+  
+  .postion {
+      position: relative;
+      top: 52px;
+  }
+  
+  .continer {
+      background-color: #2D3748;
+      padding: 10px;
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 2;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }
+  
+  .continer header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+  }
+  
+  .continer header .logo {
+      color: white;
+  }
+  
+  .continer header .links {
+      height: 20px;
+  }
+  
+  .continer header .links ul {
+      list-style-type: none;
+      display: flex;
+      height: 20px;
+  }
+  
+  .continer header .links ul a {
+      text-decoration: none;
+      margin: 0px 10px;
+      color: white;
+  }
+  
+  .continer header .icon {
+      display: none;
+  }
+  
+  @media (max-width:767px) {
+      .continer header .icon {
+          display: block;
+          position: relative;
+      }
+      .continer header .icon i {
+          cursor: pointer;
+          color: white;
+          font-weight: bold;
+      }
+      .continer header .links ul {
+          position: absolute;
+          width: 100%;
+          background-color: #4B5563;
+          top: 51px;
+          left: -3000px;
+          height: 100vh;
+          flex-direction: column;
+          transition: 2s;
+      }
+      .continer header .links ul.active {
+          left: 0px;
+      }
+      .continer header .links ul a {
+          color: white;
+          display: block;
+          width: 90%;
+          padding: 10px;
+          border-radius: 2px;
+          ;
+          margin: 10px auto;
+          padding: 10px;
+          text-align: center;
+      }
+  }
+  
+  section .background {
+      background-image: url(imgs/05.jpg);
+      background-size: cover;
+      height: 100vh;
+  }
+  
+  section .background::before {
+      content: "";
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      /* شفافية سوداء */
+  }
+  
+  section .background .content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background-color: #7F1D1D;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      color: white;
+  }
+  
+  section .bullet {
+      position: fixed;
+      right: 0px;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 3;
+  }
+  
+  section .bullet a {
+      display: block;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background-color: #7F1D1D;
+      margin: 10px 10px;
+  }
+  
+  section .color {
+      background-color: white;
+      width: 300px;
+      position: fixed;
+      left: -300px;
+      top: 50%;
+      transform: translateY(-50%);
+      height: 100%;
+      transition: 2s;
+      z-index: 3;
+  }
+  
+  section .color.active {
+      left: 0px;
+  }
+  
+  section .color .title {
+      text-align: center;
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 90%;
+      background-color: #ccc;
+      padding: 20px;
+  }
+  
+  section .color .colors div {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      margin: 10px 10px;
+      cursor: pointer;
+  }
+  
+  section .color .colors {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+  }
+  
+  section .color .colors div.frist {
+      background-color: black;
+  }
+  
+  section .color .colors div.second {
+      background-color: green;
+  }
+  
+  section .color .colors div.third {
+      background-color: gold;
+  }
+  
+  section .color .colors div.four {
+      background-color: #7F1D1D;
+      ;
+  }
+  
+  section .color .icon {
+      position: absolute;
+      top: 50%;
+      right: -20%;
+      transform: translate(-50%, -50%);
+      width: 90%;
+      padding: 10px;
+      background-color: rgba(0, 0, 0, 0.5);
+      font-size: 20px;
+      width: fit-content;
+      border-radius: 10px;
+      color: white;
+      cursor: pointer;
+  }
+  
+  section .fetures .box {
+      background-color: white;
+      padding: 10px;
+      text-align: center;
+      border-radius: 10px;
+      margin: 10px 10px;
+      line-height: 3;
+  }
+  
+  section .fetures .box h5.line {
+      background-color: #7F1D1D;
+      width: 100px;
+      height: 2px;
+      margin: auto;
+  }
+  
+  section .contact button {
+      outline: none;
+      border: none;
+      color: white;
+      padding: 5px;
+  }
